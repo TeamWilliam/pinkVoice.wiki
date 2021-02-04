@@ -6,3 +6,5 @@ Welcome to the pinkVoice wiki!
 
 - [[Arduino + Android]]
 
+- [[Arduino + Firebase]]
+

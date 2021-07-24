@@ -10,7 +10,7 @@
 
 // Set these to run example.
 #define FIREBASE_HOST "pinkvoice-a68f3-default-rtdb.firebaseio.com"
-#define FIREBASE_AUTH "wP4dE3fdrmjNmXrjz9HznAyi5DVzcp8a7adAdKnm"
+#define FIREBASE_AUTH ""
 #define WIFI_SSID "hellojihyoung"
 #define WIFI_PASSWORD "10011001"
 
@@ -220,7 +220,7 @@ void loop() {
 
 // Set these to run example.
 #define FIREBASE_HOST "pinkvoice-a68f3-default-rtdb.firebaseio.com"
-#define FIREBASE_AUTH "wP4dE3fdrmjNmXrjz9HznAyi5DVzcp8a7adAdKnm"
+#define FIREBASE_AUTH ""
 #define WIFI_SSID "KT_starbucks"
 #define WIFI_PASSWORD ""
 
